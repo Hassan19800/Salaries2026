@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مفردات مرتب 2026</title>
+
+<style>
+
+body{
+font-family: Arial;
+direction: rtl;
+background:#f4f6f9;
+margin:0;
+padding:10px;
+text-align:center;
+}
+
+.header-container{
+margin-bottom:15px;
+}
+
+.header-container img{
+width:80px;
+}
+
+.gift{
+font-size:15px;
+font-weight:bold;
+margin-top:5px;
+}
+
+h1{
+margin:5px;
+font-size:24px;
+}
+
+.civil{
+color:#555;
+margin-bottom:10px;
+}
+
+.container{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content:center;
+max-width:1000px;
+margin:auto;
+}
+
+.table-section{
+background:#fff;
+border-radius:12px;
+padding:12px;
+width:48%;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table-section h3{
+margin-bottom:10px;
+font-size:20px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:7px;
+}
+
+.row:nth-child(even){
+background:#f7f7f7;
+}
+
+label{
+width:60%;
+text-align:right;
+font-weight:800;
+font-size:17px;
+color:#000;
+}
+
+.input-label{
+color:red;
+font-weight:900;
+}
+
+input{
+width:38%;
+padding:9px;
+font-size:16px;
+text-align:center;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+input[readonly]{
+background:#eee;
+}
+
+.net-box{
+margin-top:15px;
+background:#fff;
+border-radius:15px;
+padding:15px;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.net-title{
+font-size:20px;
+font-weight:900;
+margin-bottom:10px;
+}
+
+.net-value{
+font-size:34px;
+font-weight:bold;
+color:red;
+}
+
+.buttons{
+margin-top:15px;
+}
+
+button{
+padding:12px 20px;
+font-size:16px;
+border:none;
+border-radius:8px;
+margin:5px;
+cursor:pointer;
+}
+
+.clear{background:#dc3545;color:white;}
+.print{background:#007bff;color:white;}
+
+.signature{
+margin-top:30px;
+font-size:20px;
+font-weight:bold;
+color:#333;
+}
+
+@media(max-width:768px){
+
+.container{
+flex-direction:column;
+}
+
+.table-section{
+width:100%;
+}
+
+label{
+font-size:18px;
+}
+
+input{
+font-size:18px;
+padding:11px;
+}
+
+.net-value{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header-container">
+
+<img src="90.png">
+
+<div class="gift">
+🎁 هدية مجانية من قناة حسن أبو الحسن على اليوتيوب
+</div>
+
+<h1>مفردات مرتب 2026</h1>
+
+<div class="civil">
+للمخاطبين بقانون الخدمة المدنية
+</div>
+
+</div>
+
+<div class="container">
+
+<div class="table-section">
+
+<h3>💰 الإستحقاقات</h3>
+
+<div class="row">
+<label class="input-label">💼 الأجر الوظيفي</label>
+<input id="basicSalary" oninput="formatInput(this);calculate()">
+</div>
+
+<div class="row">
+<label class="input-label">➕ جملة الأجر المكمل</label>
+<input id="additionalSalary" oninput="formatInput(this);calculate()">
+</div>
+
+<div class="row">
+<label>🏛 حصة الحكومة في التأمينات</label>
+<input id="govShare" readonly>
+</div>
+
+<div class="row">
+<label>📊 جملة الإستحقاقات</label>
+<input id="totalEarnings" readonly>
+</div>
+
+</div>
+
+
+<div class="table-section">
+
+<h3>📉 الإستقطاعات</h3>
+
+<div class="row">
+<label>🏛 حصة الحكومة في التأمينات</label>
+<input id="dedGovShare" readonly>
+</div>
+
+<div class="row">
+<label>👤 حصة الموظف في التأمينات</label>
+<input id="empShare" readonly>
+</div>
+
+<div class="row">
+<label class="input-label">🧾 مدد تأمينية</label>
+<input id="insuranceDuration" oninput="formatInput(this);calculate()">
+</div>
+
+<div class="row">
+<label>📜 الدمغة</label>
+<input id="stamp" readonly>
+</div>
+
+<div class="row">
+<label>💵 الضريبة</label>
+<input id="tax" readonly>
+</div>
+
+<div class="row">
+<label class="input-label">🏦 اشتراك صناديق</label>
+<input id="fundSubscription" oninput="formatInput(this);calculate()">
+</div>
+
+<div class="row">
+<label class="input-label">⚖ نفقة شرعية</label>
+<input id="shariaFee" oninput="formatInput(this);calculate()">
+</div>
+
+<div class="row">
+<label class="input-label">➖ استقطاعات أخرى</label>
+<input id="otherDeductions" oninput="formatInput(this);calculate()">
+</div>
+
+<div class="row">
+<label>⭐ صندوق تكريم الشهداء</label>
+<input id="martyrsFund" readonly>
+</div>
+
+<div class="row">
+<label>📉 جملة الإستقطاعات</label>
+<input id="totalDeductions" readonly>
+</div>
+
+</div>
+
+</div>
+
+<div class="net-box">
+
+<div class="net-title">
+💰 صافي المرتب
+</div>
+
+<div class="net-value" id="netSalary">
+0
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="clear" onclick="clearData()">مسح البيانات</button>
+
+<button class="print" onclick="window.print()">طباعة</button>
+
+</div>
+
+<div class="signature">
+مع تحياتي / حسن أبو الحسن
+</div>
+
+<script>
+
+function parseNumber(val){
+return parseFloat(val.replace(/,/g,''))||0;
+}
+
+function formatNumber(num){
+return num.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+}
+
+function formatInput(el){
+
+let num=parseNumber(el.value);
+if(!isNaN(num))
+el.value=num.toLocaleString('en-US');
+
+}
+
+function val(id){
+return parseNumber(document.getElementById(id).value);
+}
+
+function set(id,v){
+document.getElementById(id).value=formatNumber(v);
+}
+
+function calculate(){
+
+let basic=val("basicSalary");
+let additional=val("additionalSalary");
+let insuranceDuration=val("insuranceDuration");
+let fundSubscription=val("fundSubscription");
+let shariaFee=val("shariaFee");
+let otherDeductions=val("otherDeductions");
+
+let sum=basic+additional;
+
+let govShare=sum<=16700?sum*0.1725:16700*0.1725;
+
+set("govShare",govShare);
+set("dedGovShare",govShare);
+
+let empShare=sum<=16700?sum*0.11:16700*0.11;
+
+set("empShare",empShare);
+
+let baseAmount=sum-empShare-insuranceDuration-50;
+
+let stamp=0;
+
+if(baseAmount<=10000)
+stamp=baseAmount*8/1000;
+else
+stamp=10000*8/1000+(baseAmount-10000)*3/1000;
+
+set("stamp",stamp);
+
+let taxableAnnual=((sum-empShare-stamp-insuranceDuration)*12)-20000;
+
+let taxAnnual=0;
+
+if(taxableAnnual>0){
+
+let remaining=taxableAnnual;
+
+let brackets=[
+{limit:40000,rate:0},
+{limit:55000,rate:0.10},
+{limit:70000,rate:0.15},
+{limit:200000,rate:0.20},
+{limit:400000,rate:0.225},
+{limit:Infinity,rate:0.25}
+];
+
+let lower=0;
+
+for(let i=0;i<brackets.length;i++){
+
+let upper=brackets[i].limit;
+let rate=brackets[i].rate;
+
+if(remaining<=0)break;
+
+let taxable=Math.min(remaining,upper-lower);
+
+taxAnnual+=taxable*rate;
+
+remaining-=taxable;
+
+lower=upper;
+
+}
+
+}
+
+let taxMonthly=taxAnnual/12;
+
+set("tax",taxMonthly);
+
+let martyrsFund=sum*5/10000;
+
+set("martyrsFund",martyrsFund);
+
+let totalDeductions=govShare+empShare+stamp+taxMonthly+martyrsFund+fundSubscription+shariaFee+otherDeductions;
+
+set("totalDeductions",totalDeductions);
+
+let totalEarnings=basic+additional+govShare;
+
+set("totalEarnings",totalEarnings);
+
+let netSalary=totalEarnings-totalDeductions;
+
+document.getElementById("netSalary").innerText=formatNumber(netSalary);
+
+}
+
+function clearData(){
+
+let inputs=document.querySelectorAll("input");
+
+inputs.forEach(i=>{
+i.value="";
+});
+
+document.getElementById("netSalary").innerText="0";
+
+}
+
+</script>
+
+</body>
+</html>
